@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>비브시스 VIVSYS | 사일로 사료 곰팡이독소 억제 FeedNext</title>
-<meta name="description" content="주식회사 비브시스는 축사 사일로에 부착하는 음파공진 순환 건조 시스템 FeedNext로 저장 중 사료의 곰팡이독소 발생을 미리 억제합니다. 실증 체험 신청과 도입 문의를 받고 있습니다.">
+<meta name="description" content="주식회사 비브시스는 축사 사일로에 부착하는 음파공진 순환 건조 시스템 FeedNext로 저장 중 사료의 곰팡이독소 발생을 미리 억제합니다. 사료 안전·스마트축산·자원 절감에 기여하는 축산 기술 기업입니다.">
 <meta property="og:title" content="비브시스 VIVSYS | 사일로 속 사료, 곰팡이독소가 생기기 전에">
-<meta property="og:description" content="기존 사일로에 부착하는 음파공진 순환 건조 시스템 FeedNext. 실증 체험 신청·도입 문의.">
+<meta property="og:description" content="기존 사일로에 부착하는 음파공진 순환 건조 시스템 FeedNext. 도입 문의 vivsys@vivsys.kr">
 <meta property="og:image" content="https://vivsys.kr/hero.jpg">
 <meta property="og:url" content="https://vivsys.kr/">
 <meta property="og:type" content="website">
@@ -183,6 +183,33 @@
   footer a{color:var(--mist)}
   .sources{margin-top:26px;padding-top:20px;border-top:1px solid var(--line);font-size:12.5px}
   .sources ol{margin:6px 0 0;padding-left:18px}
+
+  /* 기관용 추가 */
+  .stats{background:var(--navy-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:0}
+  .stats ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+  .stats li{padding:30px 24px;border-left:1px solid var(--line)}
+  .stats li:first-child{border-left:0;padding-left:0}
+  .stats b{display:block;color:var(--white);font-size:clamp(22px,2.2vw,28px);font-weight:800;letter-spacing:-.02em;line-height:1.25}
+  .stats span{font-size:14.5px}
+  @media (max-width:880px){.stats ul{grid-template-columns:1fr 1fr}.stats li{border-left:0;border-top:1px solid var(--line);padding:22px 0}.stats li:nth-child(-n+2){border-top:0}}
+  .values{background:var(--navy-2)}
+  .val-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+  .val{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px}
+  .val .tag{display:inline-block;font-size:13px;font-weight:700;color:var(--sky);margin-bottom:10px}
+  .val h3{margin-bottom:8px}
+  .val p{font-size:15.5px}
+  @media (max-width:980px){.val-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:600px){.val-grid{grid-template-columns:1fr}}
+  .coop{background:var(--navy)}
+  .coop-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:2px solid var(--sky)}
+  .coop-item{padding:26px 28px 26px 0;border-bottom:1px solid var(--line)}
+  .coop-item:nth-child(even){padding-left:28px;border-left:1px solid var(--line)}
+  .coop-item p{margin-top:6px}
+  @media (max-width:720px){.coop-grid{grid-template-columns:1fr}.coop-item:nth-child(even){padding-left:0;border-left:0}}
+  .overview{width:100%;border-collapse:collapse;margin-top:28px;font-size:16px}
+  .overview th{width:150px;text-align:left;color:var(--white);font-weight:600;padding:14px 0;border-bottom:1px solid var(--line);vertical-align:top}
+  .overview td{padding:14px 0;border-bottom:1px solid var(--line)}
+  @media (max-width:600px){.overview th{width:96px}}
 </style>
 </head>
 <body>
@@ -191,12 +218,12 @@
   <div class="wrap nav">
     <a class="brand" href="#top" aria-label="비브시스 홈"><img src="leaf.png" alt="">VIVSYS</a>
     <ul>
-      <li><a href="#problem">왜 사일로인가</a></li>
-      <li><a href="#feednext">FeedNext</a></li>
-      <li><a href="#pilot">실증 체험</a></li>
+      <li><a href="#problem">문제 인식</a></li>
+      <li><a href="#feednext">핵심 기술</a></li>
+      <li><a href="#values">정책·사회적 가치</a></li>
       <li><a href="#company">회사 소개</a></li>
     </ul>
-    <a class="btn btn-main" href="#contact" data-kind="실증 체험 신청">실증 체험 신청</a>
+    <a class="btn btn-main" href="#contact">도입 문의</a>
   </div>
 </header>
 
@@ -205,14 +232,24 @@
     <div class="wrap">
       <div class="hero-copy">
         <p class="hero-name" aria-hidden="true">FeedNext<br>Platform</p>
-        <h1 id="hero-title">사일로 속 사료, 곰팡이독소 위험을 미리 낮춥니다</h1>
-        <p class="lead">곰팡이독소는 한번 생기면 없애기 어렵습니다. 비브시스의 FeedNext는 지금 쓰는 사일로에 부착해 사료를 순환·건조시키고, 곰팡이가 자라기 어려운 수분 상태로 관리하도록 설계한 장치입니다.</p>
+        <h1 id="hero-title">사료 저장 단계의 안전을 지키는 축산 기술 기업, 비브시스</h1>
+        <p class="lead">비브시스는 음파공진 순환 건조 기술로 축사 사일로 속 사료의 곰팡이독소 위험을 미리 낮추는 FeedNext를 개발합니다. 농가가 쓰던 사일로를 그대로 활용해 사료 안전, 자원 절감, 농가 소득을 함께 지키는 것이 목표입니다.</p>
         <div class="hero-actions">
-          <a class="btn btn-main" href="#contact" data-kind="실증 체험 신청">실증 체험 신청</a>
-          <a class="btn btn-line" href="#contact" data-kind="도입 문의">도입 문의</a>
+          <a class="btn btn-main" href="#contact">도입 문의</a>
+          <a class="btn btn-line" href="#feednext">기술 소개 보기</a>
         </div>
-        <p class="hero-note">축산농가와 지자체·기관을 대상으로 현장 실증 참여를 받고 있습니다.</p>
       </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="주요 현황">
+    <div class="wrap">
+      <ul>
+        <li><b>특허 출원 7건</b><span>음파공진 순환 건조 등 (2026년 11월 기준)</span></li>
+        <li><b>초기창업패키지 선정</b><span>대구창조경제혁신센터</span></li>
+        <li><b>기보벤처캠프 19기</b><span>기술보증기금 액셀러레이팅, 데모데이 발표</span></li>
+        <li><b>DCU STAR 수상</b><span>대구가톨릭대 창업경진대회 (2026)</span></li>
+      </ul>
     </div>
   </section>
 
@@ -220,7 +257,7 @@
     <div class="wrap">
       <div class="sec-head">
         <h2 id="problem-title">사료가 사일로에 들어온 뒤가 더 위험합니다</h2>
-        <p class="lead">결로와 습기가 생기는 사일로 안은 곰팡이가 자라기 좋은 환경입니다. 연구와 국제기관 자료가 보여주는 현실입니다.</p>
+        <p class="lead">결로와 습기가 생기는 사일로 안은 곰팡이가 자라기 좋은 환경입니다. 그런데 농장 저장 단계의 사료 관리는 지금까지 관리 사각지대로 남아 있었습니다.</p>
       </div>
       <div class="facts">
         <div class="fact">
@@ -261,8 +298,8 @@
   <section id="feednext" class="solution" aria-labelledby="sol-title">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="sol-title">FeedNext, 사일로에 붙이는 사료 안전 장치</h2>
-        <p class="lead">음파공진 순환 기술로 사일로 속 사료를 고르게 순환·건조해, 곰팡이가 자라기 어려운 상태로 관리하는 것을 목표로 합니다.</p>
+        <h2 id="sol-title">핵심 기술: 사일로 부착형 음파공진 순환 건조</h2>
+        <p class="lead">FeedNext는 사일로 속 사료를 고르게 순환·건조해, 곰팡이가 자라기 어려운 상태로 관리하는 것을 목표로 개발한 장치입니다.</p>
       </div>
       <div class="sol-grid">
         <ol class="steps">
@@ -272,7 +309,7 @@
         </ol>
         <figure class="photo">
           <img src="feednext-prototype.jpg" alt="스테인리스 이송관, 호퍼, 송풍 유닛으로 구성된 FeedNext 시제품" width="794" height="449">
-          <figcaption>실제 제작한 FeedNext 시제품</figcaption>
+          <figcaption>자체 제작한 FeedNext 시제품</figcaption>
           <div class="thumbs">
             <img src="proto-pipe.jpg" alt="공진 건조 이송관 근접 사진">
             <img src="proto-blower.jpg" alt="송풍·열풍 유닛 근접 사진">
@@ -284,44 +321,40 @@
         <figcaption>농장 적용 개념도 (향후 적용 예정인 모니터링 기능 포함)</figcaption>
       </figure>
       <div class="perks">
-        <div class="perk"><h3>사일로 교체가 필요 없습니다</h3><p>지금 쓰는 사일로에 부착하는 방식이라 새 사일로를 살 필요가 없습니다.</p></div>
-        <div class="perk"><h3>사료 폐기를 줄입니다</h3><p>섭취 거부, 벽면 부착·뭉침, 결빙·굳음, 부패로 버려지는 사료를 줄이는 것이 목표입니다.</p></div>
-        <div class="perk"><h3>가축 성장을 지킵니다</h3><p>곰팡이독소로 인한 사료 섭취 저하와 성장 피해를 줄여 농가 수익을 지키는 것이 목표입니다.</p></div>
+        <div class="perk"><h3>기존 설비 그대로</h3><p>지금 쓰는 사일로에 부착하는 방식이라 새 사일로를 살 필요가 없습니다.</p></div>
+        <div class="perk"><h3>사료 폐기 감소</h3><p>섭취 거부, 벽면 부착·뭉침, 결빙·굳음, 부패로 버려지는 사료를 줄이는 것이 목표입니다.</p></div>
+        <div class="perk"><h3>가축 생산성 보호</h3><p>곰팡이독소로 인한 사료 섭취 저하와 성장 피해를 줄여 농가 수익을 지키는 것이 목표입니다.</p></div>
       </div>
     </div>
   </section>
 
-  <section id="pilot" class="pilot" aria-labelledby="pilot-title">
+  <section id="values" class="values" aria-labelledby="values-title">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="pilot-title">현장 실증에 함께할 농가와 기관을 찾습니다</h2>
-        <p class="lead">실제 농장 사일로에 FeedNext를 설치해 사료 상태 변화를 함께 확인합니다. 신청하시면 담당자가 연락드려 참여 조건과 일정을 안내합니다.</p>
+        <h2 id="values-title">정책 방향과 맞닿은 기술</h2>
+        <p class="lead">FeedNext가 지향하는 가치는 축산 분야의 공공 과제와 같은 방향을 향합니다.</p>
       </div>
-      <ol class="pilot-flow">
-        <li><h3>신청</h3><p>아래 양식으로 농장·기관 정보를 남겨 주세요.</p></li>
-        <li><h3>현장 확인</h3><p>사일로 규격, 사료 종류, 보관 환경을 확인합니다.</p></li>
-        <li><h3>설치·실증</h3><p>기존 사일로에 장치를 부착하고 운영합니다.</p></li>
-        <li><h3>결과 공유</h3><p>사료 수분과 상태 변화 기록을 함께 검토합니다.</p></li>
-      </ol>
-      <div class="who">
-        <div>
-          <h3>축산농가</h3>
-          <ul>
-            <li>한우·양돈·양계·낙농 등 배합사료 사일로를 쓰는 농장</li>
-            <li>여름철 고온다습, 겨울철 결로로 사료 변질을 겪은 농장</li>
-            <li>사료 폐기나 섭취 저하가 고민인 농장</li>
-          </ul>
-        </div>
-        <div>
-          <h3>지자체·기관</h3>
-          <ul>
-            <li>축산과·농업기술센터 시범사업 협의</li>
-            <li>관내 농가 대상 실증 연계</li>
-            <li>연구기관·협회와의 공동 실증</li>
-          </ul>
-        </div>
+      <div class="val-grid">
+        <div class="val"><span class="tag">사료 안전</span><h3>축산물 안전의 출발점</h3><p>사료 단계에서 곰팡이독소 위험을 낮추는 일은 가축 건강과 축산물 안전으로 이어집니다.</p></div>
+        <div class="val"><span class="tag">스마트축산</span><h3>사람 손 없이 수분 관리</h3><p>센서와 자동 제어로 사일로 속 사료 상태를 관리하는 스마트축산 장비를 지향합니다.</p></div>
+        <div class="val"><span class="tag">자원·탄소 절감</span><h3>버려지는 사료 줄이기</h3><p>폐기되는 사료를 줄이면 사료 생산·운송·처리에 드는 자원과 배출도 함께 줄어듭니다.</p></div>
+        <div class="val"><span class="tag">농가 소득</span><h3>기존 설비를 살린 도입</h3><p>사일로를 바꾸지 않는 부착형이라 농가의 초기 부담을 낮추고 생산성 손실을 줄이는 데 초점을 맞췄습니다.</p></div>
       </div>
-      <p class="pilot-note">실증 결과 수치는 현장 실증을 마친 뒤 이 페이지에 공개할 예정입니다.</p>
+    </div>
+  </section>
+
+  <section id="coop" class="coop" aria-labelledby="coop-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="coop-title">함께할 협력 분야</h2>
+        <p class="lead">지자체, 연구기관, 산업계와 함께 농장 저장 단계의 사료 안전 문제를 풀어가고자 합니다.</p>
+      </div>
+      <div class="coop-grid">
+        <div class="coop-item"><h3>지자체·공공기관</h3><p>축산 지원사업과 시범사업 연계, 관내 농가 보급 협의</p></div>
+        <div class="coop-item"><h3>연구기관·대학</h3><p>사료 저장 환경과 곰팡이독소 저감에 관한 공동 연구</p></div>
+        <div class="coop-item"><h3>사료·사일로 산업계</h3><p>사료 제조사, 사일로 제조·설치사와의 제품 연계</p></div>
+        <div class="coop-item"><h3>축산농가</h3><p>한우·양돈·양계·낙농 등 배합사료 사일로를 쓰는 농장의 도입 상담</p></div>
+      </div>
     </div>
   </section>
 
@@ -335,6 +368,7 @@
         <li><span class="k">정부지원사업</span><span class="v">초기창업패키지 선정 (대구창조경제혁신센터)</span></li>
         <li><span class="k">액셀러레이팅</span><span class="v">기술보증기금 기보벤처캠프 19기 참여, 데모데이 발표 (2026)</span></li>
         <li><span class="k">수상</span><span class="v">DCU STAR 창업경진대회 수상 (2026)</span></li>
+        <li><span class="k">시제품</span><span class="v">사일로 부착형 순환 건조 시제품 자체 제작</span></li>
       </ul>
     </div>
   </section>
@@ -345,9 +379,17 @@
         <img class="logo-big" src="logo-white.png" alt="VIVSYS 로고" width="383" height="479">
       </div>
       <div>
-        <h2 id="company-title">주식회사 비브시스</h2>
+        <h2 id="company-title">회사 개요</h2>
         <p class="lead" style="margin-top:14px">비브시스는 음파공진 순환 기술로 사료 저장 단계의 안전 문제를 해결하는 기술 기업입니다. 농가가 이미 가진 설비를 그대로 쓰면서 사료를 지킬 수 있도록, 현장에 붙여 쓰는 장치를 만듭니다.</p>
-        <p style="margin-top:28px">사료 곰팡이독소 정보는 인스타그램 <a href="https://www.instagram.com/feedsafe.note/" target="_blank" rel="noopener">사료안전 노트(@feedsafe.note)</a>에서도 매일 전하고 있습니다.</p>
+        <table class="overview">
+          <tr><th scope="row">회사명</th><td>주식회사 비브시스 (VIVSYS Co., Ltd.)</td></tr>
+          <tr><th scope="row">설립</th><td>2025년 11월</td></tr>
+          <tr><th scope="row">업종</th><td>제조업 (공장 자동화 설비 제조 및 시스템 통합)</td></tr>
+          <tr><th scope="row">주요 분야</th><td>사일로 부착형 사료 순환·건조 장치(FeedNext), 음파공진 순환 기술</td></tr>
+          <tr><th scope="row">소재지</th><td>경상북도 경산시 하양읍 하양로 13-13, 301호 (대구가톨릭대학교 창업보육센터)</td></tr>
+          <tr><th scope="row">연락처</th><td>070-8065-0985 / vivsys@vivsys.kr</td></tr>
+        </table>
+        <p style="margin-top:24px">사료 곰팡이독소 정보는 인스타그램 <a href="https://www.instagram.com/feedsafe.note/" target="_blank" rel="noopener">사료안전 노트(@feedsafe.note)</a>에서도 매일 전하고 있습니다.</p>
       </div>
     </div>
   </section>
@@ -355,8 +397,8 @@
   <section id="contact" class="contact" aria-labelledby="contact-title">
     <div class="wrap contact-grid">
       <div>
-        <h2 id="contact-title">실증 체험 신청과<br>도입 문의</h2>
-        <p class="lead" style="margin-top:14px">남겨 주신 내용을 확인한 뒤 영업일 기준 2일 안에 연락드립니다.</p>
+        <h2 id="contact-title">도입 문의</h2>
+        <p class="lead" style="margin-top:14px">농가 도입 상담과 기관·지자체 협력 문의를 받습니다. 남겨 주신 내용을 확인한 뒤 영업일 기준 2일 안에 연락드립니다.</p>
         <dl class="direct">
           <div><dt>전화</dt><dd><a href="tel:07080650985">070-8065-0985</a></dd></div>
           <div><dt>이메일</dt><dd><a href="mailto:vivsys@vivsys.kr">vivsys@vivsys.kr</a></dd></div>
@@ -364,10 +406,9 @@
       </div>
       <form id="inq" novalidate>
         <div class="field full">
-          <span class="legend" id="kind-l">문의 종류</span>
+          <span class="legend" id="kind-l">문의 구분</span>
           <div class="seg" role="radiogroup" aria-labelledby="kind-l">
-            <label><input type="radio" name="kind" value="실증 체험 신청" checked><span>실증 체험 신청</span></label>
-            <label><input type="radio" name="kind" value="도입 문의"><span>도입 문의</span></label>
+            <label><input type="radio" name="kind" value="농가 도입 문의" checked><span>농가 도입 문의</span></label>
             <label><input type="radio" name="kind" value="기관·협력 문의"><span>기관·협력 문의</span></label>
           </div>
         </div>
@@ -380,10 +421,10 @@
             <option value="">선택해 주세요</option><option>한우</option><option>양돈</option><option>양계</option><option>낙농</option><option>기타</option><option>해당 없음(기관)</option>
           </select></div>
         <div class="field"><label for="f-silo">사일로 수량</label><input id="f-silo" name="silo" inputmode="numeric" placeholder="예: 4기"></div>
-        <div class="field full"><label for="f-msg">문의 내용</label><textarea id="f-msg" name="msg" placeholder="사료 보관에서 겪는 문제나 궁금한 점을 적어 주세요."></textarea></div>
+        <div class="field full"><label for="f-msg">문의 내용</label><textarea id="f-msg" name="msg" placeholder="궁금한 점이나 협력하고 싶은 내용을 적어 주세요."></textarea></div>
         <div class="field full consent">
           <label class="chk"><input type="checkbox" id="f-agree" name="agree"> 개인정보 수집·이용에 동의합니다 (필수)</label>
-          <p class="consent-note">수집 항목: 이름, 연락처, 농장명·기관명, 지역, 사육 축종, 사일로 수량 / 목적: 실증 체험·도입 문의 응대 / 보유 기간: 문의 처리 완료 후 1년. 동의하지 않으실 수 있으나, 이 경우 문의 접수가 어렵습니다. <a href="privacy.html">개인정보처리방침</a></p>
+          <p class="consent-note">수집 항목: 이름, 연락처, 농장명·기관명, 지역, 사육 축종, 사일로 수량 / 목적: 도입·협력 문의 응대 / 보유 기간: 문의 처리 완료 후 1년. 동의하지 않으실 수 있으나, 이 경우 문의 접수가 어렵습니다. <a href="privacy.html">개인정보처리방침</a></p>
         </div>
         <div class="field full"><button class="btn btn-main" type="submit">문의 보내기</button></div>
         <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
