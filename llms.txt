@@ -18,8 +18,9 @@
 - 이메일: vivsys@vivsys.kr
 
 ## 주요 페이지
-- 왜 필요한가 (근거와 출처): https://vivsys.kr/problem.html
-- FeedNext 핵심 기술: https://vivsys.kr/technology.html
-- 정책·협력: https://vivsys.kr/value.html
-- 회사 소개: https://vivsys.kr/company.html
-- 도입 문의: https://vivsys.kr/contact.html
+- [홈](https://vivsys.kr/): 비브시스와 FeedNext 한눈에 보기
+- [왜 필요한가](https://vivsys.kr/problem.html): 사료 저장 단계 곰팡이독소 문제의 근거와 출처
+- [FeedNext 핵심 기술](https://vivsys.kr/technology.html): 순환·음파공진 건조 원리와 시제품
+- [정책·협력](https://vivsys.kr/value.html): 정책 방향과 협력 분야
+- [회사 소개](https://vivsys.kr/company.html): 회사 개요와 소재지
+- [도입 문의](https://vivsys.kr/contact.html): 농가 도입 상담, 기관·협력 문의
